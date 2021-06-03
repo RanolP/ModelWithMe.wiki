@@ -1,5 +1,7 @@
 # Navigation
 
+## General
+
 - [Home](Home)
 
 ## [Blocks](Blocks)
